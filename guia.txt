@@ -1,0 +1,21 @@
+http://localhost/crud_encuesta/encuesta.php
+
+
+
+CREATE DATABASE IF NOT EXISTS encuesta_utcbt
+    CHARACTER SET utf8
+    COLLATE utf8_general_ci;
+
+USE encuesta_utcbt;
+
+CREATE TABLE IF NOT EXISTS encuestas (
+    id          INT AUTO_INCREMENT PRIMARY KEY,
+    nombre      VARCHAR(100)  NOT NULL,
+    apellido    VARCHAR(100)  NOT NULL,
+    email       VARCHAR(150)  NOT NULL,
+    lenguajes   VARCHAR(255)  NOT NULL DEFAULT '',
+    facultad    VARCHAR(100)  NOT NULL,
+    sexo        VARCHAR(20)   NOT NULL,
+    observacion TEXT,
+    fecha       TIMESTAMP     DEFAULT CURRENT_TIMESTAMP
+);
